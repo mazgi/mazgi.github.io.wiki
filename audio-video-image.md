@@ -17,5 +17,9 @@ ffmpeg -i input.mkv -map 0:2 -c copy track2.aac
 ## Convert image files
 
 ```shellsession
-mogrify -format jpeg *.HEIC
+magick mogrify -format jpeg *.HEIC
+```
+
+```shellsession
+magick mogrify -resize 2560x *.png
 ```
