@@ -4,6 +4,16 @@
 ffmpeg -i input.mov -vf 'fps=15,scale=800:-1' output.gif
 ```
 
+## Extract a specific track
+
+```shellsession
+ffmpeg -i input.mkv -map 1:a -c copy track1.aac
+```
+
+```shellsession
+ffmpeg -i input.mkv -map 0:2 -c copy track2.aac
+```
+
 ## Convert image files
 
 ```shellsession
