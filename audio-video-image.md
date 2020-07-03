@@ -7,7 +7,7 @@ ffmpeg -i input.mov -vf 'fps=15,scale=800:-1' output.gif
 ## Extract a specific track
 
 ```shellsession
-ffmpeg -i input.mkv -map 0 -codec copy output.mp4
+ffmpeg -i input.mkv -map 0:v:0 -map 0:a:0 -codec copy output.mp4
 ```
 
 ```shellsession
