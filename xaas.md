@@ -9,4 +9,6 @@ account/project|[AWS Account](https://aws.amazon.com/account/)|Azure Account|[Go
 
 ## Links
 
+- [[aws]]
+- [[azure]]
 - [[google-cloud]]
