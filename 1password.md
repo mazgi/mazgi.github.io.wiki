@@ -1,0 +1,2 @@
+- https://developer.1password.com/docs/cli/reference/management-commands/document/
+- https://developer.1password.com/docs/cli/reference/management-commands/item/
