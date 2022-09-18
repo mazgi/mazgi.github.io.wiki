@@ -16,7 +16,7 @@ done
 
 ## Subscriptions
 
-Show the active Subscription ID.
+Show the active Subscription ID without other fields or quotes.
 
 ```console
 az account show --query='id' --output=tsv
