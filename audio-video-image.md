@@ -4,6 +4,15 @@
 ffmpeg -i input.mov -vf 'fps=15,scale=800:-1' output.gif
 ```
 
+https://trac.ffmpeg.org/wiki/Seeking
+
+> Input seeking
+> The -ss parameter needs to be specified somewhere before -i:
+
+```shellsession
+ffmpeg -ss 0 -t 30 -i input.mov -vf 'fps=15,scale=800:-1' output.gif
+```
+
 ## Extract a specific track
 
 ```shellsession
