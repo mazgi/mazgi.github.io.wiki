@@ -36,3 +36,9 @@ magick mogrify -format jpeg *.HEIC
 ```shellsession
 magick mogrify -resize 2560x *.png
 ```
+
+## Convert PDF to image
+
+```shellsession
+convert -density 300 in.pdf out-%d.png
+```
