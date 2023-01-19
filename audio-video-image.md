@@ -1,3 +1,9 @@
+## Audio and Image to Video
+
+```shellsession
+ffmpeg -loop 1 -i image.jpeg -i audio.m4a -shortest out.mp4
+```
+
 ## Movie to animation GIF
 
 ```shellsession
