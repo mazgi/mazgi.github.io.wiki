@@ -33,6 +33,10 @@ ffmpeg -i input.mkv -map 1:a -c copy track1.aac
 ffmpeg -i input.mkv -map 0:2 -c copy track2.aac
 ```
 
+```shellsession
+ffmpeg -i input.mkv -map 0:s:0 -c:s copy sub1.sup
+```
+
 ## Convert image files
 
 ```shellsession
