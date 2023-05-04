@@ -10,6 +10,10 @@ ffmpeg -loop 1 -i image.jpeg -i audio.m4a -shortest out.mp4
 ffmpeg -f concat -safe 0 -i <(for f in *.m4a; do echo "file '$PWD/$f'"; done) -c copy concat.m4a
 ```
 
+See also https://trac.ffmpeg.org/wiki/Concatenate#Automaticallygeneratingtheinputfile
+
+> If your shell supports process substitution (like Bash and Zsh), you can avoid explicitly creating a list file and do the whole thing in a single line. This would be impossible with the concat protocol (see below). Make sure to generate absolute paths here, since ffmpeg will resolve paths relative to the list file your shell may create in a directory such as "/proc/self/fd/".
+
 ## Movie to animation GIF
 
 ```shellsession
