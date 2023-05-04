@@ -4,6 +4,12 @@
 ffmpeg -loop 1 -i image.jpeg -i audio.m4a -shortest out.mp4
 ```
 
+## Concat Audio or Video
+
+```shellsession
+ffmpeg -f concat -safe 0 -i <(for f in *.m4a; do echo "file '$PWD/$f'"; done) -c copy concat.m4a
+```
+
 ## Movie to animation GIF
 
 ```shellsession
