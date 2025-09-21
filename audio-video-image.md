@@ -29,6 +29,12 @@ https://trac.ffmpeg.org/wiki/Seeking
 ffmpeg -ss 0 -t 30 -i input.mov -vf 'fps=15,scale=800:-1' output.gif
 ```
 
+## Extract images from a video
+
+```shellsession
+ffmpeg -i input.mp4 -ss 00:01 -t 1 -vf "fps=1,scale=800:-1" "output-%02d.png"
+```
+
 ## Extract a specific track
 
 ```shellsession
